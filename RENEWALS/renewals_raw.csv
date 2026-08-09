@@ -1,0 +1,35 @@
+record_id,customer_id,domain,service,billing_cycle,amount,registered_on,renews_on,status,contact_email
+R001,CUST101,pkhosting-demo01.pk,Shared Hosting,12,"Rs. 4,500",15/08/2025,15/08/2026,active,demo01@example.com
+R002,CUST102,vps-cloud02.pk,VPS Hosting,12,"PKR 32,000",20/08/2025,20/08/2026,active,client02@webmail.pk
+R003,CUST103,sslsecure03.pk,SSL Certificate,12,Rs.2,200,25/12/2024,03/04/2026,active,ssl03@mail.pk
+R004,CUST104,domainreg04.pk,.pk Domain Registration,12,"Rs. 1,800",25/12/2025,25/12/2026,active,dom04@mail.pk
+R005,CUST105,hosting-basic05.pk,Shared Hosting,12,"Rs. 5,000",12/08/2025,25/08/2026,active,basic05@mail.pk
+R006,CUST106,vpspro06.pk,VPS Hosting,1,PKR2500,01/08/2026,01/09/2026,active,vps06@mail.pk
+R007,CUST107,sslbasic07.pk,SSL Certificate,12,2500/-,05/08/2025,05/08/2026,active,ssl07@mail.pk
+R008,CUST108,emailhost08.pk,Email Hosting,12,(500),10/01/2025,10/01/2026,cancelled,refund08@mail.pk
+R009,CUST109,sslpremium09.pk,SSL Certificate,12,$45.00,15/08/2025,15/08/2026,active,ssl09@mail.pk
+R010,CUST110,vpsstartup10.pk,VPS Hosting,12,"Rs. 18,000",10/08/2025,10/08/2026,active,vps10@mail.pk
+R011,CUST110,vpsstartup10.pk,VPS Hosting,12,"Rs. 19,500",10/08/2025,10/08/2026,active,vps10@mail.pk
+R012,CUST111,hostingelite11.pk,Shared Hosting,12,"Rs. 4,800",32/01/2026,32/01/2027,active,elite11@mail.pk
+R013,CUST112,domainquick12.pk,.pk Domain Registration,12,"Rs. 1,500",20/08/2026,20/08/2025,active,quick12@mail.pk
+R014,CUST113,HTTP://WWW.Example13.PK/,Shared Hosting,12,"Rs. 4,200",18/08/2025,18/08/2026,active,messy13@mail.pk
+R015,CUST114,example14.pk/,VPS Hosting,12,"Rs. 22,000",22/08/2025,22/08/2026,active,messy14@mail.pk
+R016,CUST115,WWW.SAMPLE15.PK,SSL Certificate,12,"Rs. 1,900",28/08/2025,28/08/2026,active,messy15@mail.pk
+R017,CUST116,hostingempty16.pk,Shared Hosting,12,,05/08/2025,05/08/2026,active,empty16@mail.pk
+R018,CUST117,hostinganon17.pk,Shared Hosting,12,"Rs. 3,600",08/08/2025,08/08/2026,active,
+R019,CUST118,hostingcancel18.pk,Shared Hosting,12,"Rs. 5,200",12/08/2025,12/08/2026,cancelled,cancel18@mail.pk
+R020,CUST119,vpssuspend19.pk,VPS Hosting,12,"Rs. 25,000",14/08/2025,14/08/2026,suspended,suspend19@mail.pk
+R021,CUST120,hostingrefund20.pk,Shared Hosting,12,-1200,16/08/2025,16/08/2026,active,refund20@mail.pk
+R022,CUST121,domainrenew21.pk,.pk Domain Registration,12,"Rs. 1,650",19/08/2025,19/08/2026,active,renew21@mail.pk
+R023,CUST122,sslwildcard22.pk,SSL Certificate,12,"Rs. 6,000",21/08/2025,21/08/2026,active,wildcard22@mail.pk
+R024,CUST123,hostingexpired23.pk,Shared Hosting,12,"Rs. 4,000",01/01/2024,01/01/2025,expired,expired23@mail.pk
+R025,CUST124,vpsmega24.pk,VPS Hosting,1,"Rs. 3,800",03/07/2026,03/08/2026,active,mega24@mail.pk
+R026,CUST125,domainlast25.pk,.pk Domain Registration,12,"Rs. 1,400",02/09/2025,02/09/2026,active,last25@mail.pk
+R027,CUST126,hostingafter26.pk,Shared Hosting,12,"Rs. 4,700",03/09/2025,03/09/2026,active,after26@mail.pk
+R028,CUST127,hostingbefore27.pk,Shared Hosting,12,"Rs. 5,100",02/08/2025,02/08/2026,active,before27@mail.pk
+R029,CUST128,vpsduplicate28.pk,VPS Hosting,12,"Rs. 15,000",25/08/2025,25/08/2026,active,dup28@mail.pk
+R030,CUST128,vpsduplicate28.pk,VPS Hosting,12,"Rs. 15,000",25/08/2025,25/08/2026,active,dup28@mail.pk
+R031,CUST129,sslgood29.pk,SSL Certificate,24,"Rs. 3,000",30/08/2024,30/08/2026,active,good29@mail.pk
+R032,CUST130,emailpro30.pk,Email Hosting,6,"Rs. 2,100",03/03/2026,03/09/2026,active,pro30@mail.pk
+R033,CUST131,hostingbademail31.pk,Shared Hosting,12,"Rs. 3,900",06/08/2025,06/08/2026,active,not-an-email
+R034,CUST132,vpsfinal32.pk,VPS Hosting,12,"Rs. 20,500",09/08/2025,09/08/2026,active,final32@mail.pk
